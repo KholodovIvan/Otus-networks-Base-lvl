@@ -23,7 +23,6 @@
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/e4cf1b85-94b9-49e6-b4ae-0c1c9eab711b" />
 
-
 ##### b. Изучите текущий файл running configuration.
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/93f3ad01-f6dc-4062-a48f-fb05e088832b" />
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/cffbc2c4-8bf3-4934-92a6-4f20878b0100" />
@@ -36,6 +35,23 @@
 ##### 0-4, 5-15. Доступно 16 виртуальных линий 
 ##### c.	Изучите файл загрузочной конфигурации (startup configuration), который содержится в энергонезависимом ОЗУ (NVRAM).
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/1c369947-7d4e-4d75-9eff-d204bd946bb9" />
+
+### Почему появляется это сообщение?
 ##### Сообщение появляется потому, что в данный момент нет сохраненного файла конфигурации
+##### d.	Изучите характеристики SVI для VLAN 1.
+<img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/1b125733-ad37-4b19-b55b-46c49045b0ea" />
+
+##### Vlan1 отключен
+##### MTU 1500 bytes, пропускная способность 1 Gbps
+##### MAC-адрес 0003.e43b.eb86 совпадает с базовым
+##### Используется стандартная Ethernet-инкапсуляция (ARPA)
+##### Через устройство не прошло ни одного пакета
+
+### Назначен ли IP-адрес сети VLAN 1?
+##### IP-адрес не назначен
+
+### *Данный интерфейс включен?*
+##### нет 
+
 
 
