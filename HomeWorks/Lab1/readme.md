@@ -105,6 +105,9 @@
 ##### enable secret class
 ##### banner motd #
 ##### Unauthorized access is strictly prohibited. #
+<img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/78caa0e8-c4f1-4466-8ab4-a0bc988c0161" />
+<img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/f46cc2f4-be55-425e-b438-7ce874468cad" />
+
 
 
 
